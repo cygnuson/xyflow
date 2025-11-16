@@ -194,7 +194,7 @@ export type ViewportHelperFunctions = {
   fitBounds: FitBounds;
   /**
    * With this function you can translate a screen pixel position (relative to the viewport) to a flow position. It is useful
-   * for implementing drag and drop from a sidebar for example. 
+   * for implementing drag and drop from a sidebar for example.
    *
    * @param clientPosition - the screen / client position. When you are working with events you can use event.clientX and event.clientY
    * @param options.snapToGrid - if true, the converted position will be snapped to the grid
